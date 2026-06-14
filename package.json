@@ -1,0 +1,30 @@
+{
+  "name": "minecraft-server-dl-cli",
+  "version": "0.1.0",
+  "description": "Download official Minecraft Java server.jar by version.",
+  "type": "module",
+  "bin": {
+    "mc-server-dl": "./bin/mc-server-dl.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node ./bin/mc-server-dl.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "minecraft",
+    "server",
+    "cli",
+    "downloader",
+    "mojang"
+  ],
+  "author": "DoSer ZBlock",
+  "license": "MIT"
+}
