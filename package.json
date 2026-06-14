@@ -4,7 +4,7 @@
   "description": "Download official Minecraft Java server.jar by version.",
   "type": "module",
   "bin": {
-    "mc-server-dl": "./bin/mc-server-dl.mjs"
+    "mc-server-dl": "bin/mc-server-dl.mjs"
   },
   "files": [
     "bin",
